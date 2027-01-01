@@ -363,14 +363,14 @@ margin:15px 0;
 
     <p>
       প্রতিটি সম্পূর্ণ ভিডিও থেকে
-      <b>৳৫</b> পাবেন।
+      <b>৳1</b> পাবেন।
     </p>
 
     <br>
 
     <p>
       এই Cycle-এ সর্বোচ্চ আয়:
-      <b>৳৫০</b>
+      <b>৳10</b>
     </p>
 
   </div>
@@ -751,7 +751,7 @@ async function loadUser() {
     // VIDEO CYCLE RESET
     // =================================
     //
-    // যদি আগের Cycle-এর ৳৫০ শেষ হয়
+    // যদি আগের Cycle-এর ৳১০ শেষ হয়
     // এবং নতুন Unlock Credit থাকে,
     // তাহলে নতুন Cycle শুরু হবে।
     //
@@ -759,7 +759,7 @@ async function loadUser() {
 
     if (
       unlockCredits > 0 &&
-      cycleEarned >= 50
+      cycleEarned >= 10
     ) {
 
 
@@ -813,7 +813,7 @@ async function loadUser() {
 
           if (
             freshCredits > 0 &&
-            freshCycleEarned >= 50
+            freshCycleEarned >= 10
           ) {
 
 
@@ -1087,7 +1087,7 @@ function renderVideos(
 
 
       button.textContent =
-        "✅ ভিডিও সম্পূর্ণ করেছি — ৳৫";
+        "✅ ভিডিও সম্পূর্ণ করেছি — ৳1";
 
 
       button.onclick =
@@ -1271,11 +1271,11 @@ async function completeVideo(
           // =================================
 
           if (
-            cycleEarned >= 50
+            cycleEarned >= 10
           ) {
 
             throw new Error(
-              "এই Cycle-এর ৳৫০ সম্পূর্ণ হয়েছে।"
+              "এই Cycle-এর ৳10 সম্পূর্ণ হয়েছে।"
             );
 
           }
@@ -1318,16 +1318,16 @@ async function completeVideo(
 
 
           // =================================
-          // EARN ৳5
+          // EARN ৳1
           // =================================
 
           cycleEarned =
-            cycleEarned + 5;
+            cycleEarned + 1;
 
 
 
           const newBalance =
-            balance + 5;
+            balance + 1;
 
 
 
@@ -1347,16 +1347,16 @@ async function completeVideo(
 
 
               // =====================================
-    // CHECK 50 TAKA COMPLETE
+    // CHECK 10 TAKA COMPLETE
     // =====================================
 
     let newCredits = credits;
 
-    if (cycleEarned >= 50) {
+    if (cycleEarned >= 10) {
 
       newCredits = credits - 1;
 
-      cycleEarned = 50;
+      cycleEarned = 10;
 
     }
 
@@ -1406,7 +1406,7 @@ async function completeVideo(
 
   showSuccessPopup(
   "🎉 ভিডিও সম্পূর্ণ হয়েছে!",
-  "আপনি ৫৳ পেয়েছেন!\n\nবর্তমান Balance: ৳" + result.balance
+  "আপনি ১৳ পেয়েছেন!\n\nবর্তমান Balance: ৳" + result.balance
 );
 
 
@@ -1513,7 +1513,7 @@ window.closeCustomPopup = closeCustomPopup;
     </div>
 
     <div id="popupMessage" class="popup-message">
-      আপনি ৳৫ পেয়েছেন!
+      আপনি ৳১ পেয়েছেন!
     </div>
 
     <div class="popup-info">
@@ -1525,7 +1525,7 @@ window.closeCustomPopup = closeCustomPopup;
         </div>
 
         <strong id="popupCycle">
-          ৳5
+          ৳১
         </strong>
       </div>
 
